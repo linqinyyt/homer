@@ -1,0 +1,88 @@
+---
+title: "Lin's Dashboard"
+subtitle: "个人互联网基础设施导航"
+icon: "fas fa-compass"
+
+header: true
+navbar: true
+footer: '<p>Powered by <a href="https://github.com/homer-dashboard/homer">Homer</a> on Cloudflare Pages</p>'
+
+columns: "3"
+connectivityCheck: false
+
+defaults:
+  layout: columns
+  colorTheme: auto
+
+theme: default
+
+links:
+  - name: "GitHub"
+    icon: "fab fa-github"
+    url: "https://github.com/linqinyyt"
+    target: "_blank"
+  - name: "Cloudflare"
+    icon: "fas fa-cloud"
+    url: "https://dash.cloudflare.com"
+    target: "_blank"
+  - name: "编辑此导航"
+    icon: "fas fa-edit"
+    url: "https://github.com/linqinyyt/homer/edit/main/public/assets/config.yml"
+    target: "_blank"
+
+services:
+  - name: "个人基础设施"
+    icon: "fas fa-server"
+    items:
+      - name: "图床 (ImgBed)"
+        icon: "fas fa-images"
+        subtitle: "Cloudflare Pages + R2 图床与文件托管"
+        tag: "storage"
+        url: "https://cloudflare-imgbed-e3h.pages.dev"
+        target: "_blank"
+      - name: "剪贴板 (Pastebin)"
+        icon: "fas fa-clipboard"
+        subtitle: "跨端文本与大文件端到端加密中转"
+        tag: "tools"
+        url: "https://pb.lin20061011.workers.dev"
+        target: "_blank"
+      - name: "实时互传 (Live Mode)"
+        icon: "fas fa-bolt"
+        subtitle: "免登微信，扫码即连双向加密互传"
+        tag: "live"
+        url: "https://pb.lin20061011.workers.dev/live"
+        target: "_blank"
+      - name: "订阅提醒 (SubsTracker)"
+        icon: "fas fa-bell"
+        subtitle: "服务器、机场与会员到期提醒及账单统计"
+        tag: "ops"
+        url: "https://subscription-manager.lin20061011.workers.dev"
+        target: "_blank"
+      - name: "服务监控 (UptimeFlare)"
+        icon: "fas fa-heartbeat"
+        subtitle: "状态页监控与 Resend 邮件告警"
+        tag: "ops"
+        url: "https://uptimeflare-1cn.pages.dev"
+        target: "_blank"
+
+  - name: "云平台与控制台"
+    icon: "fas fa-cloud"
+    items:
+      - name: "Cloudflare Dashboard"
+        icon: "fas fa-shield-alt"
+        subtitle: "Workers / Pages / R2 / D1 / KV 管理"
+        tag: "cloud"
+        url: "https://dash.cloudflare.com"
+        target: "_blank"
+      - name: "GitHub"
+        icon: "fab fa-github"
+        subtitle: "个人代码仓库与 Actions 自动部署"
+        tag: "dev"
+        url: "https://github.com/linqinyyt"
+        target: "_blank"
+      - name: "Resend"
+        icon: "fas fa-envelope"
+        subtitle: "邮件通知发信记录与额度管理"
+        tag: "mail"
+        url: "https://resend.com/emails"
+        target: "_blank"
